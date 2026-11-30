@@ -1,0 +1,26 @@
+VERSECRAFT — SOURCE PACK / PAQUET DU CODE SOURCE
+https://github.com/viperhill1/Versecraft
+
+[English]
+This pack lets you read the code of Versecraft and run it yourself, without the compiled exe.
+  app\                 the full source code (Lua), readable with any text editor
+  runtime\             the official LÖVE 11.5 engine, unmodified (love2d.org)
+  app\bin\libzstd.dll  the official Zstandard 1.5.6 library, unmodified (facebook/zstd)
+  Lancer-Versecraft.bat  double-click to start the app (a black window flashes for a second)
+
+Verify the binaries yourself: their SHA-256 match the official downloads
+(PowerShell: Get-FileHash runtime\love.dll). See SHA256SUMS.txt.
+Your data is kept in the "data" folder created next to this file.
+License: GPL-3.0-or-later (LICENSE). The Versecraft name and logo are reserved (TRADEMARKS.md).
+
+[Français]
+Ce paquet te permet de lire le code de Versecraft et de le lancer toi-même, sans l'exe compilé.
+  app\                 tout le code source (Lua), lisible avec n'importe quel éditeur de texte
+  runtime\             le moteur officiel LÖVE 11.5, non modifié (love2d.org)
+  app\bin\libzstd.dll  la bibliothèque officielle Zstandard 1.5.6, non modifiée (facebook/zstd)
+  Lancer-Versecraft.bat  double-clique pour lancer l'app (une fenêtre noire apparaît une seconde)
+
+Vérifie les binaires toi-même : leur SHA-256 correspond aux téléchargements officiels
+(PowerShell : Get-FileHash runtime\love.dll). Voir SHA256SUMS.txt.
+Tes données sont gardées dans le dossier « data » créé à côté de ce fichier.
+Licence : GPL-3.0 ou ultérieure (LICENSE). Le nom et le logo Versecraft sont réservés (TRADEMARKS.md).
