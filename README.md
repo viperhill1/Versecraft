@@ -46,6 +46,16 @@ Windows may show a SmartScreen warning the first time (the exe is not signed yet
 
 The full guide is inside the app: **?** button or **F1**. The app starts in English; switch to French with the **⚙** button.
 
+## Security check
+
+Every release is scanned on VirusTotal, and the result is posted here.
+
+| Version | File | VirusTotal | SHA-256 |
+|---|---|---|---|
+| v0.60 | `Versecraft-v0.60.zip` | [0 / 65 detections](https://www.virustotal.com/gui/file/8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2) | `8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2` |
+
+To check that your download is the original, compare its SHA-256 with the one above (PowerShell: `Get-FileHash Versecraft-v0.60.zip`).
+
 ## Updating
 
 **New version of the app** — the app tells you when one is out.
@@ -106,6 +116,16 @@ Les données sont lues **directement dans les fichiers du jeu installé** : l'ap
 Windows peut afficher un avertissement SmartScreen au premier lancement (l'exe n'est pas encore signé) : « Informations complémentaires » → « Exécuter quand même ».
 
 L'app démarre en anglais : passe-la en français avec le bouton **⚙**. Le guide complet est dans l'app : bouton **?** ou touche **F1**.
+
+### Vérification de sécurité
+
+Chaque version est analysée sur VirusTotal, et le résultat est publié ici.
+
+| Version | Fichier | VirusTotal | SHA-256 |
+|---|---|---|---|
+| v0.60 | `Versecraft-v0.60.zip` | [0 / 65 détections](https://www.virustotal.com/gui/file/8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2) | `8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2` |
+
+Pour vérifier que ton téléchargement est l'original, compare son SHA-256 avec celui ci-dessus (PowerShell : `Get-FileHash Versecraft-v0.60.zip`).
 
 ### Mettre à jour
 
