@@ -56,6 +56,8 @@ Every release is scanned on VirusTotal, and the result is posted here.
 
 To check that your download is the original, compare its SHA-256 with the one above (PowerShell: `Get-FileHash Versecraft-v0.60.zip`).
 
+The DLLs shipped next to `Versecraft.exe` are byte-identical to the official [LÖVE 11.5](https://github.com/love2d/love/releases/tag/11.5) and [Zstandard 1.5.6](https://github.com/facebook/zstd/releases/tag/v1.5.6) downloads. Each release also has a **source pack** (`Versecraft-vX.YY-source.zip`): the full code, the official LÖVE engine and a launcher, to read and run the app yourself.
+
 **Two isolated alerts inside the zip (false positives):**
 - [`Versecraft.exe`](https://www.virustotal.com/gui/file/bcbfb736334c04f6edcbd142f1a5c0f18e0fbf915c4fdf2369b4929b329219ec): 1 / 68, SecureAge only, a machine-learning engine known for false positives on new, unsigned programs; Microsoft, Kaspersky, ESET, Bitdefender and the 63 others find nothing. Signing the app is planned.
 - [`OpenAL32.dll`](https://www.virustotal.com/gui/file/d328341339ed44cbbfc9203d4cb8110db0cca3ad8ce1247fe160cf411d130240): 1 / 70, SecureAge again (its APEX engine). It's the stock audio library shipped with the LÖVE engine, first seen on VirusTotal in 2024 and submitted hundreds of times by other LÖVE games.
@@ -130,6 +132,8 @@ Chaque version est analysée sur VirusTotal, et le résultat est publié ici.
 | v0.60 | `Versecraft-v0.60.zip` | [0 / 65 détections](https://www.virustotal.com/gui/file/8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2) | `8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2` |
 
 Pour vérifier que ton téléchargement est l'original, compare son SHA-256 avec celui ci-dessus (PowerShell : `Get-FileHash Versecraft-v0.60.zip`).
+
+Les DLL livrées à côté de `Versecraft.exe` sont identiques à l'octet près aux téléchargements officiels de [LÖVE 11.5](https://github.com/love2d/love/releases/tag/11.5) et de [Zstandard 1.5.6](https://github.com/facebook/zstd/releases/tag/v1.5.6). Chaque version a aussi un **paquet du code source** (`Versecraft-vX.YY-source.zip`) : tout le code, le moteur LÖVE officiel et un lanceur, pour lire et lancer l'app toi-même.
 
 **Deux alertes isolées dans le zip (faux positifs) :**
 - [`Versecraft.exe`](https://www.virustotal.com/gui/file/bcbfb736334c04f6edcbd142f1a5c0f18e0fbf915c4fdf2369b4929b329219ec) : 1 / 68, seulement SecureAge, un moteur par apprentissage automatique connu pour ses faux positifs sur les programmes récents et non signés ; Microsoft, Kaspersky, ESET, Bitdefender et les 63 autres ne trouvent rien. La signature de l'app est prévue.
