@@ -251,8 +251,8 @@ E.exact = {
   ["La version modifiée le plus récemment remplace l'autre. La première fois, si les deux PC ont des données différentes, l'app te demande laquelle garder."] =
     "The most recently changed version replaces the other. The first time, if both PCs have different data, the app asks which one to keep.",
   ["D'où viennent les informations ?"] = "Where does the information come from?",
-  ["Minerais, plans et missions : lus dans les fichiers du jeu installé ; scmdb.net en secours. Prix des boutiques : communauté UEX (uexcorp.space). Décompression : bibliothèque libre Zstandard (licence BSD). Positions des bandes de l'Aaron Halo : CaptSheppard. Modèle de résistance et d'instabilité des roches : recherche communautaire d'Evergr3n et Mort13. "] =
-    "Ores, blueprints and missions: read from the installed game files; scmdb.net as a fallback. Shop prices: UEX community (uexcorp.space). Decompression: the free Zstandard library (BSD license). Aaron Halo band positions: CaptSheppard. Rock resistance and instability model: community research by Evergr3n and Mort13. ",
+  ["Minerais, plans et missions : lus dans les fichiers du jeu installé ; scmdb.net en secours. Prix des boutiques : communauté UEX (uexcorp.space). Décompression : bibliothèque libre Zstandard (licence BSD). Positions des bandes de l'Aaron Halo : CaptSheppard. Modèle de résistance et d'instabilité des roches : recherche communautaire d'Evergr3n et Mort13. Gestion de l'énergie des vaisseaux : d'après la logique publiée par erkul.games. "] =
+    "Ores, blueprints and missions: read from the installed game files; scmdb.net as a fallback. Shop prices: UEX community (uexcorp.space). Decompression: the free Zstandard library (BSD license). Aaron Halo band positions: CaptSheppard. Rock resistance and instability model: community research by Evergr3n and Mort13. Ship power management: based on the logic published by erkul.games. ",
   ["Ce sont des données de la communauté : elles peuvent différer un peu du jeu."] = "Some of this is community data: it may differ a little from the game.",
 
   -- inventaire / captures / raffinage

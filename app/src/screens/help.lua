@@ -188,7 +188,7 @@ H.SECTIONS = {
     { "s", "Clique « Synchroniser maintenant » sur chaque PC. Active « Automatique » pour que ça se fasse tout seul." },
     { "t", "La version modifiée le plus récemment remplace l'autre. La première fois, si les deux PC ont des données différentes, l'app te demande laquelle garder." },
     { "h", "D'où viennent les informations ?" },
-    { "p", L("Minerais, plans et missions : lus dans les fichiers du jeu installé ; scmdb.net en secours. Prix des boutiques : communauté UEX (uexcorp.space). Décompression : bibliothèque libre Zstandard (licence BSD). Positions des bandes de l'Aaron Halo : CaptSheppard. Modèle de résistance et d'instabilité des roches : recherche communautaire d'Evergr3n et Mort13. ")
+    { "p", L("Minerais, plans et missions : lus dans les fichiers du jeu installé ; scmdb.net en secours. Prix des boutiques : communauté UEX (uexcorp.space). Décompression : bibliothèque libre Zstandard (licence BSD). Positions des bandes de l'Aaron Halo : CaptSheppard. Modèle de résistance et d'instabilité des roches : recherche communautaire d'Evergr3n et Mort13. Gestion de l'énergie des vaisseaux : d'après la logique publiée par erkul.games. ")
       .. L("Ce sont des données de la communauté : elles peuvent différer un peu du jeu.") },
   } },
 }
