@@ -74,6 +74,7 @@ Versecraft t'aide à **fabriquer (crafting) dans Star Citizen**. Tout part d'une
 - Données de jeu : Star Citizen (Cloud Imperium Games), lues dans ton installation.
 - Prix : communauté **UEX** (uexcorp.space). Bandes de l'Aaron Halo : **CaptSheppard**.
 - Modèle de résistance et d'instabilité des roches : recherche communautaire d'**Evergr3n** et **Mort13**.
+- Gestion de l'énergie des vaisseaux : d'après la logique publiée par **erkul.games**.
 - Composants libres : voir [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 Star Citizen est une marque de Cloud Imperium Rights LLC. Versecraft est un outil de fan non officiel, sans lien avec Cloud Imperium Games ni Roberts Space Industries. Open source sous [GPL-3.0](LICENSE) ; le nom et le logo sont réservés ([TRADEMARKS.md](TRADEMARKS.md)).

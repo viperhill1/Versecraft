@@ -74,6 +74,7 @@ Versecraft helps you **craft in Star Citizen**. Everything starts from a simple 
 - Game data: Star Citizen (Cloud Imperium Games), read from your installation.
 - Prices: **UEX** community (uexcorp.space). Aaron Halo bands: **CaptSheppard**.
 - Rock resistance and instability model: community research by **Evergr3n** and **Mort13**.
+- Ship power management: based on the logic published by **erkul.games**.
 - Open-source components: see [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 Star Citizen is a trademark of Cloud Imperium Rights LLC. Versecraft is an unofficial fan tool, not affiliated with Cloud Imperium Games or Roberts Space Industries. Open source under [GPL-3.0](LICENSE); the name and logo are reserved ([TRADEMARKS.md](TRADEMARKS.md)).

@@ -83,7 +83,7 @@ To check that your download is the original, compare its SHA-256 with the one ab
 
 **Goal 1 — Sign the app (US$10 / month).** A code signing certificate removes the "Windows protected your PC" warning when you download and run Versecraft. Every coffee goes straight to it. Thank you!
 
-Credits: [UEX](https://uexcorp.space) community prices, Aaron Halo bands by CaptSheppard, rock resistance and instability model from community research by Evergr3n and Mort13.
+Credits: [UEX](https://uexcorp.space) community prices, Aaron Halo bands by CaptSheppard, rock resistance and instability model from community research by Evergr3n and Mort13, ship power management based on the logic published by [erkul.games](https://www.erkul.games).
 
 ---
 
@@ -155,6 +155,8 @@ Pour vérifier que ton téléchargement est l'original, compare son SHA-256 avec
 - Soutenir le projet : ☕ https://buymeacoffee.com/viperhill
 
 **🎯 Objectif 1 — Signer l'app (10 $ US / mois).** Un certificat de signature de code enlève l'avertissement « Windows a protégé votre ordinateur » quand tu télécharges et lances Versecraft. Chaque café va directement là. Merci !
+
+Crédits : prix de la communauté [UEX](https://uexcorp.space), bandes de l'Aaron Halo par CaptSheppard, modèle de résistance et d'instabilité des roches issu de la recherche communautaire d'Evergr3n et Mort13, gestion de l'énergie des vaisseaux d'après la logique publiée par [erkul.games](https://www.erkul.games).
 
 ---
 
