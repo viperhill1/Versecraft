@@ -1,0 +1,8 @@
+# Données du joueur, builds et binaires
+data/
+Publication/
+extraction/
+captures/
+*.exe
+*.dll
+*.zip

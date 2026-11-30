@@ -76,14 +76,14 @@ To check that your download is the original, compare its SHA-256 with the one ab
 ## More
 
 - [Overview](DEVELOPMENT.md): features, requirements, version history ([version française](DEVELOPPEMENT.md)).
-- [Licence](LICENCE.txt): free for personal use, all rights reserved.
+- **Open source** under [GPL-3.0](LICENSE): read the code, build it yourself ([BUILDING.md](BUILDING.md)), contribute. The name and logo stay reserved ([TRADEMARKS.md](TRADEMARKS.md)).
 - Support the project: ☕ https://buymeacoffee.com/viperhill
 
 ### 🎯 Funding goal
 
 **Goal 1 — Sign the app (US$10 / month).** A code signing certificate removes the "Windows protected your PC" warning when you download and run Versecraft. Every coffee goes straight to it. Thank you!
 
-Credits: [UEX](https://uexcorp.space) community prices, Aaron Halo bands by CaptSheppard.
+Credits: [UEX](https://uexcorp.space) community prices, Aaron Halo bands by CaptSheppard, rock resistance and instability model from community research by Evergr3n and Mort13.
 
 ---
 
@@ -151,7 +151,7 @@ Pour vérifier que ton téléchargement est l'original, compare son SHA-256 avec
 ### Plus d'infos
 
 - [Présentation](DEVELOPPEMENT.md) ([English](DEVELOPMENT.md)) : fonctionnalités, configuration requise, historique des versions.
-- [Licence](LICENCE.txt) : gratuit pour un usage personnel, tous droits réservés.
+- **Open source** sous [GPL-3.0](LICENSE) : lis le code, compile-le toi-même ([BUILDING.md](BUILDING.md)), contribue. Le nom et le logo restent réservés ([TRADEMARKS.md](TRADEMARKS.md)).
 - Soutenir le projet : ☕ https://buymeacoffee.com/viperhill
 
 **🎯 Objectif 1 — Signer l'app (10 $ US / mois).** Un certificat de signature de code enlève l'avertissement « Windows a protégé votre ordinateur » quand tu télécharges et lances Versecraft. Chaque café va directement là. Merci !

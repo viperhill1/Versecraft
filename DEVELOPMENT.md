@@ -12,7 +12,7 @@ Versecraft helps you **craft in Star Citizen**. Everything starts from a simple 
 
 - **Always up to date**: the data comes from your installed game, so the app follows every patch.
 - **Safe**: the game is never modified.
-- **Free** for personal use.
+- **Free and open source** (GPL-3.0).
 
 ## Features
 
@@ -73,6 +73,7 @@ Versecraft helps you **craft in Star Citizen**. Everything starts from a simple 
 - Code and maintenance: **Viperhill**.
 - Game data: Star Citizen (Cloud Imperium Games), read from your installation.
 - Prices: **UEX** community (uexcorp.space). Aaron Halo bands: **CaptSheppard**.
-- Open-source components: see `LICENCES-TIERS.txt` in the download.
+- Rock resistance and instability model: community research by **Evergr3n** and **Mort13**.
+- Open-source components: see [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
-Star Citizen is a trademark of Cloud Imperium Rights LLC. Versecraft is an unofficial fan tool, not affiliated with Cloud Imperium Games or Roberts Space Industries. All rights reserved — see [LICENCE.txt](LICENCE.txt).
+Star Citizen is a trademark of Cloud Imperium Rights LLC. Versecraft is an unofficial fan tool, not affiliated with Cloud Imperium Games or Roberts Space Industries. Open source under [GPL-3.0](LICENSE); the name and logo are reserved ([TRADEMARKS.md](TRADEMARKS.md)).
