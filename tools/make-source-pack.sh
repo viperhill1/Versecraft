@@ -24,7 +24,7 @@ Z="$WORK/zstd-v1.5.6-win64/dll/libzstd.dll"
 check "$Z"               4d540a749823e5b8a6eb56deca5715150442d45f1e8863dd185fc31002b9b5d1
 cp "$L"/love.exe "$L"/*.dll "$WORK/$OUT/runtime/"
 cp "$L/license.txt" "$WORK/$OUT/runtime/LOVE-license.txt"
-git archive HEAD | tar -x -C "$WORK/$OUT" --exclude=docs --exclude=tools/make-source-pack.sh --exclude=.gitignore
+git archive HEAD | tar -x -C "$WORK/$OUT" --exclude=docs --exclude=tools --exclude=.gitignore
 cp "$Z" "$WORK/$OUT/app/bin/libzstd.dll"
 cp tools/source-pack/* "$WORK/$OUT/"
 (cd "$WORK" && find "$OUT" -exec touch -d "2026-01-01 00:00" {} + && zip -qr -X "$ROOT/$OUT.zip" "$OUT")
