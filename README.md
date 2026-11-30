@@ -57,8 +57,8 @@ Every release is scanned on VirusTotal, and the result is posted here.
 To check that your download is the original, compare its SHA-256 with the one above (PowerShell: `Get-FileHash Versecraft-v0.60.zip`).
 
 **Two isolated alerts inside the zip (false positives):**
-- [`Versecraft.exe`](https://www.virustotal.com/gui/file/bcbfb736334c04f6edcbd142f1a5c0f18e0fbf915c4fdf2369b4929b329219ec): 1 / 68, SecureAge only. This engine flags unsigned programs it doesn't know yet; Microsoft, Kaspersky, ESET, Bitdefender and the 63 others find nothing. Signing the app is planned.
-- [`OpenAL32.dll`](https://www.virustotal.com/gui/file/d328341339ed44cbbfc9203d4cb8110db0cca3ad8ce1247fe160cf411d130240): 1 / 70, same vendor. It's the stock audio library shipped with the LÖVE engine, first seen on VirusTotal in 2024 and submitted hundreds of times by other LÖVE games.
+- [`Versecraft.exe`](https://www.virustotal.com/gui/file/bcbfb736334c04f6edcbd142f1a5c0f18e0fbf915c4fdf2369b4929b329219ec): 1 / 68, SecureAge only, a machine-learning engine known for false positives on new, unsigned programs; Microsoft, Kaspersky, ESET, Bitdefender and the 63 others find nothing. Signing the app is planned.
+- [`OpenAL32.dll`](https://www.virustotal.com/gui/file/d328341339ed44cbbfc9203d4cb8110db0cca3ad8ce1247fe160cf411d130240): 1 / 70, SecureAge again (its APEX engine). It's the stock audio library shipped with the LÖVE engine, first seen on VirusTotal in 2024 and submitted hundreds of times by other LÖVE games.
 
 ## Updating
 
@@ -132,8 +132,8 @@ Chaque version est analysée sur VirusTotal, et le résultat est publié ici.
 Pour vérifier que ton téléchargement est l'original, compare son SHA-256 avec celui ci-dessus (PowerShell : `Get-FileHash Versecraft-v0.60.zip`).
 
 **Deux alertes isolées dans le zip (faux positifs) :**
-- [`Versecraft.exe`](https://www.virustotal.com/gui/file/bcbfb736334c04f6edcbd142f1a5c0f18e0fbf915c4fdf2369b4929b329219ec) : 1 / 68, seulement SecureAge. Ce moteur signale les programmes non signés qu'il ne connaît pas encore ; Microsoft, Kaspersky, ESET, Bitdefender et les 63 autres ne trouvent rien. La signature de l'app est prévue.
-- [`OpenAL32.dll`](https://www.virustotal.com/gui/file/d328341339ed44cbbfc9203d4cb8110db0cca3ad8ce1247fe160cf411d130240) : 1 / 70, même éditeur. C'est la bibliothèque de son standard livrée avec le moteur LÖVE, vue sur VirusTotal depuis 2024 et soumise des centaines de fois par d'autres jeux LÖVE.
+- [`Versecraft.exe`](https://www.virustotal.com/gui/file/bcbfb736334c04f6edcbd142f1a5c0f18e0fbf915c4fdf2369b4929b329219ec) : 1 / 68, seulement SecureAge, un moteur par apprentissage automatique connu pour ses faux positifs sur les programmes récents et non signés ; Microsoft, Kaspersky, ESET, Bitdefender et les 63 autres ne trouvent rien. La signature de l'app est prévue.
+- [`OpenAL32.dll`](https://www.virustotal.com/gui/file/d328341339ed44cbbfc9203d4cb8110db0cca3ad8ce1247fe160cf411d130240) : 1 / 70, encore SecureAge (son moteur APEX). C'est la bibliothèque de son standard livrée avec le moteur LÖVE, vue sur VirusTotal depuis 2024 et soumise des centaines de fois par d'autres jeux LÖVE.
 
 ### Mettre à jour
 
