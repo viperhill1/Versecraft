@@ -39,7 +39,7 @@ local L = require("lib.i18n").L
 local byId = {}
 for _, sc in ipairs(screens) do byId[sc.id] = sc end
 
-APP_VERSION = "0.60"
+APP_VERSION = "0.61"
 local app = { tab = "craft", toastMsg = nil, toastT = 0, updating = false, log = {} }
 
 function app.tab_index()

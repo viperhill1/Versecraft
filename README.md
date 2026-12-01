@@ -11,10 +11,10 @@ Coded and maintained by **Viperhill**. *Formerly SC Companion.*
 
 ---
 
-### ✨ New in v0.60
-**SC Companion is now Versecraft.** Remove (unequip) a ship component in the configurator · blueprint sync no longer freezes with large game logs.
+### ✨ New in v0.61
+**Versecraft is now open source (GPL-3.0).** New **Missions** tab: contracts by guild and contractor, rank ladders and mission series · mining: laser crafting quality, enter your rock scan, "can I crack it?" and in-game test reports · weapon attachments (game 5.0) · much lighter on your PC while you play.
 
-**v0.59:** crafting filters · mining ship cards and a rock simulator · salvage tools with shareable measurements and an operation calculator · weapon alpha, penetration and armor check · near-instant start-up.
+**v0.60:** SC Companion became Versecraft · remove (unequip) a ship component · blueprint sync no longer freezes with large game logs.
 
 <p align="center">
   <img src="docs/screen-crafting.png" width="49%" alt="Crafting filters">
@@ -95,10 +95,10 @@ Credits: [UEX](https://uexcorp.space) community prices, Aaron Halo bands by Capt
 
 👉 **[Télécharger la dernière version](../../releases/latest)**
 
-### ✨ Nouveau dans la v0.60
-**SC Companion s'appelle maintenant Versecraft.** Retirer (déséquiper) un composant dans le configurateur · la synchro des plans ne fige plus avec de gros journaux du jeu.
+### ✨ Nouveau dans la v0.61
+**Versecraft est maintenant open source (GPL-3.0).** Nouvel onglet **Missions** : contrats par guilde et par donneur, échelles de rangs et séries de missions · minage : qualité des lasers, entre ton scan de roche, « peut-on la casser ? » et envoi de tes essais en jeu · accessoires d'arme (jeu 5.0) · beaucoup plus léger pour ton PC pendant que tu joues.
 
-**v0.59 :** filtres du crafting · fiches des vaisseaux de minage et simulateur de roche · outils de récupération avec mesures à partager et calculateur d'opération · alpha, pénétration et test du blindage des armes · ouverture presque instantanée.
+**v0.60 :** SC Companion est devenu Versecraft · retirer (déséquiper) un composant de vaisseau · la synchro des plans ne fige plus avec de gros journaux du jeu.
 
 ### Ce qu'elle fait
 

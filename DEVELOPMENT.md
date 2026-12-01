@@ -1,6 +1,6 @@
 # Versecraft — overview
 
-> **Coded and maintained by Viperhill** · version **0.60** · Windows · English / français
+> **Coded and maintained by Viperhill** · version **0.61** · Windows · English / français
 > Support the project: https://buymeacoffee.com/viperhill
 > *[Version française](DEVELOPPEMENT.md)*
 
@@ -29,7 +29,7 @@ Versecraft helps you **craft in Star Citizen**. Everything starts from a simple 
 ### Mining
 - **Mining route**: the fewest stops to get what you are missing.
 - **Live signature scanner**: the app reads the number shown by the mining scanner and tells you which rock it is, in the app or in an overlay on top of the game. Rocks with an ore you need are marked ★.
-- **Mining ships** (Prospector, MOLE, Golem, Hyun): heads and modules with their stats, and a rock simulator showing the effect of your setup and gadgets on a random rock.
+- **Mining ships** (Prospector, MOLE, Golem, Hyun): heads and modules with their stats, laser crafting quality, and a rock simulator: roll a random rock or enter your scan (composition and mass), see the effect of your setup and gadgets, and whether you can crack it.
 - Guides for ores, locations and refineries.
 
 ### Inventory and refining
@@ -41,6 +41,10 @@ Versecraft helps you **craft in Star Citizen**. Everything starts from a simple 
 - Weapons: DPS, alpha, damage per projectile, penetration, range, and whether they get through a target ship's armor.
 - Salvage: heads, modules and storage; your own salvage measurements, easy to share with the community; an operation calculator (RMC and aUEC per hour, solo or with a hauler).
 - Your hangar of saved setups, sent to crafting in one click.
+
+### Missions
+- Browse the game's contracts by guild and contractor, with the rank ladder, the missions unlocked at each rank and mission series (which mission unlocks the next).
+- For each mission: locations, reputation gained, items and blueprints it can give.
 
 ### Also
 - Your owned blueprints ticked automatically while you play.
@@ -64,6 +68,7 @@ Versecraft helps you **craft in Star Citizen**. Everything starts from a simple 
 | 0.54 – 0.55 | App icon, public release. |
 | 0.56 | Blueprint import with the game in French, "My refining" view, English by default, new version notice. |
 | 0.57 | Live signature scanner with an overlay on top of the game. |
+| 0.61 | Missions browser (ranks and series). Mining: laser crafting quality, rock entered from your scan, “can I crack it?” and in-game test reports. Weapon attachments (game 5.0). Much lighter on your PC while you play. Open source (GPL-3.0) with a source pack. |
 | 0.60 | New name: Versecraft (formerly SC Companion). Remove (unequip) a ship component. Blueprint sync reads large game logs without freezing. |
 | 0.59 | Crafting filters, mission details, mining and salvage cards, rock simulator, salvage measurements and calculator, weapon alpha / penetration / armor, faster start-up. |
 | 0.58 | Check for updates from Settings, quality presets MIN / 500 / 700 / 900 / MAX, funding goal. |
