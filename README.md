@@ -52,7 +52,7 @@ Every release is scanned on VirusTotal, and the result is posted here.
 
 | Version | File | VirusTotal | SHA-256 |
 |---|---|---|---|
-| v0.61 | `Versecraft-v0.61.zip` | [VirusTotal report](https://www.virustotal.com/gui/file/fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124) | `fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124` |
+| v0.61 | `Versecraft-v0.61.zip` | [0 / 66 detections](https://www.virustotal.com/gui/file/fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124) | `fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124` |
 | v0.60 | `Versecraft-v0.60.zip` | [0 / 65 detections](https://www.virustotal.com/gui/file/8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2) | `8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2` |
 
 To check that your download is the original, compare its SHA-256 with the one above (PowerShell: `Get-FileHash Versecraft-v0.61.zip`).
@@ -130,7 +130,7 @@ Chaque version est analysée sur VirusTotal, et le résultat est publié ici.
 
 | Version | Fichier | VirusTotal | SHA-256 |
 |---|---|---|---|
-| v0.61 | `Versecraft-v0.61.zip` | [Rapport VirusTotal](https://www.virustotal.com/gui/file/fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124) | `fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124` |
+| v0.61 | `Versecraft-v0.61.zip` | [0 / 66 détections](https://www.virustotal.com/gui/file/fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124) | `fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124` |
 | v0.60 | `Versecraft-v0.60.zip` | [0 / 65 détections](https://www.virustotal.com/gui/file/8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2) | `8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2` |
 
 Pour vérifier que ton téléchargement est l'original, compare son SHA-256 avec celui ci-dessus (PowerShell : `Get-FileHash Versecraft-v0.61.zip`).
