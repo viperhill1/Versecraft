@@ -82,6 +82,15 @@ The DLLs shipped next to `Versecraft.exe` are byte-identical to the official [L�
 - **Open source** under [GPL-3.0](LICENSE): read the code, build it yourself ([BUILDING.md](BUILDING.md)), contribute. The name and logo stay reserved ([TRADEMARKS.md](TRADEMARKS.md)).
 - Support the project: ☕ https://buymeacoffee.com/viperhill
 
+### Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org) *(application in progress)*.
+
+- Releases are built automatically from this repository by [GitHub Actions](.github/workflows/build.yml), using only the official LÖVE and Zstandard binaries.
+- Team: [Viperhill](https://github.com/viperhill1) — author, reviewer and approver of every release. Changes from other contributors are reviewed before they are merged.
+- Privacy: Versecraft never sends your data anywhere; it only downloads public data (version check, shop prices). See [PRIVACY.md](PRIVACY.md).
+- Uninstall: close the app and delete its folder. Your data is in the `data` folder inside it.
+
 ### 🎯 Funding goal
 
 **Goal 1 — Sign the app (US$10 / month).** A code signing certificate removes the "Windows protected your PC" warning when you download and run Versecraft. Every coffee goes straight to it. Thank you!
@@ -159,6 +168,15 @@ Les DLL livrées à côté de `Versecraft.exe` sont identiques à l'octet près 
 - [Présentation](DEVELOPPEMENT.md) ([English](DEVELOPMENT.md)) : fonctionnalités, configuration requise, historique des versions.
 - **Open source** sous [GPL-3.0](LICENSE) : lis le code, compile-le toi-même ([BUILDING.md](BUILDING.md)), contribue. Le nom et le logo restent réservés ([TRADEMARKS.md](TRADEMARKS.md)).
 - Soutenir le projet : ☕ https://buymeacoffee.com/viperhill
+
+### Politique de signature du code (Code signing policy)
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org) *(demande en cours)*.
+
+- Les versions sont compilées automatiquement à partir de ce dépôt par [GitHub Actions](.github/workflows/build.yml), avec seulement les binaires officiels de LÖVE et Zstandard.
+- Équipe : [Viperhill](https://github.com/viperhill1) — auteur, réviseur et approbateur de chaque version. Les changements proposés par d'autres sont relus avant d'être intégrés.
+- Confidentialité : Versecraft n'envoie jamais tes données ; il télécharge seulement des données publiques (vérification de version, prix des boutiques). Voir [PRIVACY.md](PRIVACY.md).
+- Désinstaller : ferme l'app et supprime son dossier. Tes données sont dans le dossier `data` à l'intérieur.
 
 **🎯 Objectif 1 — Signer l'app (10 $ US / mois).** Un certificat de signature de code enlève l'avertissement « Windows a protégé votre ordinateur » quand tu télécharges et lances Versecraft. Chaque café va directement là. Merci !
 
