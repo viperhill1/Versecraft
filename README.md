@@ -52,9 +52,10 @@ Every release is scanned on VirusTotal, and the result is posted here.
 
 | Version | File | VirusTotal | SHA-256 |
 |---|---|---|---|
+| v0.61 | `Versecraft-v0.61.zip` | [VirusTotal report](https://www.virustotal.com/gui/file/fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124) | `fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124` |
 | v0.60 | `Versecraft-v0.60.zip` | [0 / 65 detections](https://www.virustotal.com/gui/file/8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2) | `8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2` |
 
-To check that your download is the original, compare its SHA-256 with the one above (PowerShell: `Get-FileHash Versecraft-v0.60.zip`).
+To check that your download is the original, compare its SHA-256 with the one above (PowerShell: `Get-FileHash Versecraft-v0.61.zip`).
 
 The DLLs shipped next to `Versecraft.exe` are byte-identical to the official [LÖVE 11.5](https://github.com/love2d/love/releases/tag/11.5) and [Zstandard 1.5.6](https://github.com/facebook/zstd/releases/tag/v1.5.6) downloads. Each release also has a **source pack** (`Versecraft-vX.YY-source.zip`): the full code, the official LÖVE engine and a launcher, to read and run the app yourself.
 
@@ -129,9 +130,10 @@ Chaque version est analysée sur VirusTotal, et le résultat est publié ici.
 
 | Version | Fichier | VirusTotal | SHA-256 |
 |---|---|---|---|
+| v0.61 | `Versecraft-v0.61.zip` | [Rapport VirusTotal](https://www.virustotal.com/gui/file/fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124) | `fcce3313f8e1bb7b14348e9478789ff96ad0c4be02e5e7ca8ee271a955239124` |
 | v0.60 | `Versecraft-v0.60.zip` | [0 / 65 détections](https://www.virustotal.com/gui/file/8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2) | `8dcf9bc014e9d4701bb0279bf57797218befe6708865ed0c9fc6e774f28ef3e2` |
 
-Pour vérifier que ton téléchargement est l'original, compare son SHA-256 avec celui ci-dessus (PowerShell : `Get-FileHash Versecraft-v0.60.zip`).
+Pour vérifier que ton téléchargement est l'original, compare son SHA-256 avec celui ci-dessus (PowerShell : `Get-FileHash Versecraft-v0.61.zip`).
 
 Les DLL livrées à côté de `Versecraft.exe` sont identiques à l'octet près aux téléchargements officiels de [LÖVE 11.5](https://github.com/love2d/love/releases/tag/11.5) et de [Zstandard 1.5.6](https://github.com/facebook/zstd/releases/tag/v1.5.6). Chaque version a aussi un **paquet du code source** (`Versecraft-vX.YY-source.zip`) : tout le code, le moteur LÖVE officiel et un lanceur, pour lire et lancer l'app toi-même.
 
