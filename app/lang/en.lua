@@ -1115,4 +1115,9 @@ E.exact["Une série : « → Débloque » indique la mission suivante, « ↳ Ap
 E.exact["Clique une mission pour voir les lieux, la réputation gagnée, les objets et les plans qu'elle peut donner (✓ = plan déjà possédé)."] = "Click a mission to see its locations, the reputation gained, the items and the blueprints it can give (✓ = blueprint already owned)."
 E.exact["La recherche trouve une mission par son nom, son donneur, un plan ou un objet. Les filtres gardent un système, les missions qui donnent des plans, celles en série…"] = "Search finds a mission by its name, contractor, a blueprint or an item. The filters keep one system, missions that give blueprints, missions in a series…"
 E.exact["Le jeu calcule le montant en aUEC pendant la partie : il n'est affiché que pour les rares contrats à montant fixe."] = "The game calculates the aUEC payout during play: it is only shown for the few contracts with a fixed amount."
+E.exact["Accessoires d'arme"] = "Weapon attachments"
+E.exact["Optiques"] = "Optics"
+E.exact["Bouche du canon"] = "Muzzle"
+E.exact["Sous le canon"] = "Underbarrel"
+E.exact["Autres accessoires"] = "Other attachments"
 return E

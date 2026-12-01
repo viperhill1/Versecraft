@@ -11,6 +11,11 @@ X.CLASS = {
 X.GRADE = { "A", "B", "C", "D" }
 
 local WEIGHT = { Light = { "Léger", 1 }, Medium = { "Moyen", 2 }, Heavy = { "Lourd", 3 } }
+local ATTACH_SUB = {
+  IronSight = { "Optiques", "scope", 1 },
+  Barrel = { "Bouche du canon", "muzzle", 2 },
+  BottomAttachment = { "Sous le canon", "underbarrel", 3 },
+}
 local PIECE = {
   Char_Armor_Helmet = { "Casques", "helmet", 1 }, Char_Armor_Torso = { "Torses", "torso", 2 },
   Char_Armor_Arms = { "Bras", "arms", 3 }, Char_Armor_Legs = { "Jambes", "legs", 4 },
@@ -93,6 +98,11 @@ function X.path(b)
       p[3] = k and node(L("kind:") .. k[3], k[2], k[3], k[4]) or node("kind:?", "Autres armes", "unknown", 9)
     elseif b.type == "ammo" then
       p[2] = node("ammo", "Munitions", "ammo", 3)
+    elseif b.type == "attachments" then
+      -- accessoires d'arme (catégorie du jeu depuis 5.0) : optiques, bouche du canon, sous le canon
+      p[2] = node("attachments", "Accessoires d'arme", "scope", 4)
+      local sub = ATTACH_SUB[b.sub or ""]
+      p[3] = sub and node("att:" .. b.sub, sub[1], sub[2], sub[3]) or node("att:?", "Autres accessoires", "unknown", 9)
     else
       p[2] = node(b.type, b.type, "unknown", 9)
     end

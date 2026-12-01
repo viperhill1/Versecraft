@@ -169,6 +169,22 @@ D.ammo = function(c, x, y, s)
     arc(ox, -0.3, 0.15, math.pi, 2 * math.pi, x, y, s)
   end
 end
+-- accessoires d'arme : lunette, bouche du canon, sous le canon
+D.scope = function(c, x, y, s)
+  rect(-0.85, -0.3, 1.7, 0.6, x, y, s, "line", 0.25)
+  circ(-0.85, 0, 0.3, x, y, s); circ(0.85, 0, 0.3, x, y, s)
+  line({ -0.3, 0.3, -0.3, 0.7, 0.3, 0.7, 0.3, 0.3 }, x, y, s)
+end
+D.muzzle = function(c, x, y, s)
+  rect(-0.95, -0.2, 0.9, 0.4, x, y, s)
+  rect(-0.05, -0.35, 0.95, 0.7, x, y, s, "line", 0.1)
+  line({ 0.25, -0.35, 0.25, 0.35 }, x, y, s); line({ 0.55, -0.35, 0.55, 0.35 }, x, y, s)
+end
+D.underbarrel = function(c, x, y, s)
+  rect(-0.9, -0.55, 1.8, 0.35, x, y, s)
+  rect(-0.45, -0.2, 0.9, 0.45, x, y, s, "line", 0.1)
+  line({ 0.45, 0.02, 0.95, -0.1 }, x, y, s); line({ 0.45, 0.02, 0.95, 0.3 }, x, y, s)
+end
 -- classes
 D.civil = function(c, x, y, s) poly({ -0.8, 0, 0, -0.8, 0.8, 0, 0.55, 0, 0.55, 0.8, -0.55, 0.8, -0.55, 0 }, x, y, s) end
 D.military = function(c, x, y, s)
